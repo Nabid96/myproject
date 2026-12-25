@@ -26,3 +26,11 @@ The development workflow includes editing files locally,
 
 staging changes, creating commits and pushing updates to GitHub.
 
+## Feature Branch Workflow
+
+Feature branches allow developers to work on individual
+changes without affecting the main development branch.
+
+Local feature branches can be pushed to GitHub for
+collaboration, code review and pull requests.
+
