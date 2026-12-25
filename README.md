@@ -12,3 +12,8 @@ This project is now connected to GitHub using SSH.
 
 I am learning how to edit files directly on GitHub,
 push local commits and pull remote changes.
+
+## Remote Repository Workflow
+
+I have learned how to fetch remote commits, compare changes
+and merge updates into my local repository.
