@@ -1,1 +1,2 @@
 Git workflow practice
+Review changes before committing.
