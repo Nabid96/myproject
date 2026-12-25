@@ -17,3 +17,14 @@ push local commits and pull remote changes.
 
 I have learned how to fetch remote commits, compare changes
 and merge updates into my local repository.
+
+
+
+\## Local Development Workflow
+
+
+
+The development workflow includes editing files locally,
+
+staging changes, creating commits and pushing updates to GitHub.
+
