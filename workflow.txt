@@ -1,2 +1,4 @@
 Git workflow practice
 Review changes before committing.
+Always check Git status.
+Use descriptive commit messages.
