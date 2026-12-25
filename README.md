@@ -18,9 +18,7 @@ push local commits and pull remote changes.
 I have learned how to fetch remote commits, compare changes
 and merge updates into my local repository.
 
-
-
-\## Local Development Workflow
+## Local Development Workflow
 
 
 
