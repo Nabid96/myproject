@@ -34,3 +34,11 @@ changes without affecting the main development branch.
 Local feature branches can be pushed to GitHub for
 collaboration, code review and pull requests.
 
+## Git GUI Workflow
+
+Git graphical user interfaces allow developers to manage
+repositories without typing every command manually.
+
+Cursor provides integrated source control for creating
+branches, reviewing changes, staging files, committing
+changes and synchronising with GitHub.
