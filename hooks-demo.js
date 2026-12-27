@@ -1,2 +1,2 @@
 const message = "Testing Git hooks";
-const version = 2;
+const version = 3;
