@@ -1,0 +1,32 @@
+name: Website CI
+
+on:
+  push:
+    branches:
+      - cicd-demo
+  pull_request:
+    branches:
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check HTML file
+        run: test -f index.html
+
+      - name: Check README file
+        run: test -f README.md
+
+      - name: Check website status
+        run: grep -q "working" ci-status.txt
+
+      - name: Confirm success
+        run: echo "All website checks passed!"
