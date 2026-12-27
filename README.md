@@ -43,3 +43,4 @@ repositories without typing every command manually.
 Cursor provides integrated source control for creating
 branches, reviewing changes, staging files, committing
 changes and synchronising with GitHub.
+This project uses GitHub Actions for automated checks.
