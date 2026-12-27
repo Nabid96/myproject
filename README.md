@@ -1,3 +1,4 @@
+![Website CI](https://github.com/Nabid96/myproject/actions/workflows/ci.yml/badge.svg?branch=cicd-demo)
 # My First Git Project
 
 This project is for learning Git and GitHub.
